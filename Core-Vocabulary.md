@@ -1,13 +1,6 @@
 # What is Core Vocabulary?
 Core vocabulary consists of the **most frequently used and essential words** that appear in JLPT N1 exams. These words are commonly found in books, newspapers, business meetings, and academic writing. Mastering them will significantly improve comprehension and fluency.
 
-### How to Learn Core Vocabulary Effectively
-1. **Read in Context**: Don't just memorize words—see how they're used in sentences.
-2. **Use Flashcards**: Apps like Anki or Quizlet help reinforce memory.
-3. **Practice Writing**: Try using new words in your daily reports or essays.
-4. **Listen Actively**: Pay attention to these words in news broadcasts and conversations.
-5. **Group Similar Words**: Learn synonyms, antonyms, and related words together.
-
 ---
 
 | **Section** | **日本語** | **Description** |
