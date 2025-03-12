@@ -19,3 +19,77 @@ Core vocabulary consists of the **most frequently used and essential words** tha
 | [**12. Social Issues Vocabulary**](https://github.com/potatoscript/japanese/wiki/Social-Issues-Vocabulary) | 社会問題の語彙 | This section focuses on vocabulary related to social issues, including poverty, inequality, human rights, and social movements. |
 | [**13. Daily Life & Culture Vocabulary**](https://github.com/potatoscript/japanese/wiki/Daily-Life-Culture-Vocabulary) | 日常生活・文化の語彙 | Offers vocabulary related to everyday life, customs, and cultural aspects of Japan. Includes terms related to food, shopping, transportation, and more. |
 | [**14. Advanced Idiomatic Expressions**](https://github.com/potatoscript/japanese/wiki/Advanced-Idiomatic-Expressions) | 高度な慣用表現 | Learn advanced idiomatic expressions and colloquial phrases, perfect for sounding more like a native speaker in both casual and professional settings. |
+
+
+---
+
+### **📝 日報 (Daily Report) Example Using 5 Words**:
+
+**日報 (2025年3月12日)**
+
+今日は、プロジェクトの進捗を確認し、いくつかの問題点を生じました。予算の高騰が問題となり、無駄遣いを抑えるために、支出の見直しを行うことになりました。チームメンバーに、計画に従い、規則を遵守するように指示を出しました。今後は、より効率的に情報を集約し、目標に向けて一丸となって進めるようにします。  
+*(Today, I checked the progress of the project and identified several issues. The rising budget costs became a problem, so we decided to review expenses to suppress waste. I instructed team members to comply with the plan and regulations. Moving forward, we will centralize information more efficiently and work together towards our goals.)*
+
+---
+
+### **1. 定める（さだめる） – To set, determine**  
+- 会社は新しい規則を定める必要がある。  
+*(The company needs to set new rules.)*
+
+### **2. 生じる（しょうじる） – To generate, cause**  
+- 新しい技術が問題を生じることもある。  
+*(New technology can sometimes generate problems.)*
+
+### **3. 従事する（じゅうじする） – To engage in**  
+- 彼はマーケティング部門に従事している。  
+*(He is engaged in the marketing department.)*
+
+### **4. 余儀なくされる（よぎなくされる） – Be forced to**  
+- 予算の不足で、プロジェクトは延期を余儀なくされた。  
+*(Due to budget shortages, the project was forced to be postponed.)*
+
+### **5. 高騰する（こうとうする） – To soar, rise sharply**  
+- 原材料の価格が急激に高騰している。  
+*(The prices of raw materials are soaring sharply.)*
+
+### **6. 無駄遣い（むだづかい） – Waste (money, time, etc.)**  
+- 無駄遣いを減らすために、予算を見直すべきだ。  
+*(To reduce waste, we should review the budget.)*
+
+### **7. 留意する（りゅういする） – To keep in mind, pay attention**  
+- 計画を進める前に、リスクを留意することが重要だ。  
+*(It’s important to keep in mind the risks before proceeding with the plan.)*
+
+### **8. 同様（どうよう） – The same, similar**  
+- 彼の意見は私の意見と同様だ。  
+*(His opinion is the same as mine.)*
+
+### **9. 遵守する（じゅんしゅする） – To comply with, observe**  
+- すべての社員は会社の規則を遵守する必要がある。  
+*(All employees must comply with the company’s rules.)*
+
+### **10. 集約する（しゅうやくする） – To centralize, consolidate**  
+- 情報を集約して、効率的に管理することが大切だ。  
+*(It is important to centralize the information and manage it efficiently.)*
+
+### **11. 抑える（おさえる） – To suppress, hold down**  
+- コストを抑えるために、無駄な支出を減らす必要がある。  
+*(To suppress costs, unnecessary expenses need to be reduced.)*
+
+### **12. 目論む（もくろむ） – To plan, scheme**  
+- 彼は新しいビジネスを立ち上げることを目論んでいる。  
+*(He is planning to start a new business.)*
+
+### **13. 先駆ける（さきがける） – To pioneer, be the first**  
+- その企業は新しい技術を先駆けて導入した。  
+*(The company pioneered the introduction of new technology.)*
+
+### **14. 厳格（げんかく） – Strict, severe**  
+- その会社は厳格な品質管理を行っている。  
+*(The company has strict quality control.)*
+
+### **15. 融通が効く（ゆうずうがきく） – Flexible, adaptable**  
+- 彼は融通が効くので、どんな状況にも適応できる。  
+*(He is flexible and can adapt to any situation.)*
+
+
