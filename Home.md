@@ -1,5 +1,4 @@
 # Daily Training
-[menu](#jlpt-n1)
 
 | **Title** | **Remark** |  
 | -------------| -----|  
